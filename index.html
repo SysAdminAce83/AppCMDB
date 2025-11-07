@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DAYCO Enterprise App Catalog (DEAC) System</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+<script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "recharts": "https://aistudiocdn.com/recharts@^3.3.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "jspdf": "https://aistudiocdn.com/jspdf@2.5.1/dist/jspdf.umd.min.js",
+    "html2canvas": "https://aistudiocdn.com/html2canvas@1.4.1/dist/html2canvas.min.js"
+  }
+}
+</script>
+<style>
+  @keyframes gradient-shift {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+  }
+
+  .gradient-blue-tile {
+    background: linear-gradient(-45deg, #007bff, #0056b3, #007bff);
+    background-size: 200% 200%;
+    animation: gradient-shift 5s ease infinite;
+    transition: all 0.3s ease-in-out;
+  }
+  .gradient-blue-tile:hover {
+    box-shadow: 0 10px 15px -3px rgba(0, 123, 255, 0.5), 0 4px 6px -2px rgba(0, 123, 255, 0.25);
+  }
+
+  .gradient-green-tile {
+    background: linear-gradient(-45deg, #28a745, #1e7e34, #28a745);
+    background-size: 200% 200%;
+    animation: gradient-shift 5s ease infinite reverse;
+    transition: all 0.3s ease-in-out;
+  }
+  .gradient-green-tile:hover {
+    box-shadow: 0 10px 15px -3px rgba(40, 167, 69, 0.5), 0 4px 6px -2px rgba(40, 167, 69, 0.25);
+  }
+
+  .card-hover-effect {
+    transition: all 0.3s ease-in-out;
+    border: 1px solid transparent; /* default transparent border */
+  }
+  .card-hover-effect:hover {
+    transform: translateY(-5px); /* subtle lift */
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15); /* stronger shadow */
+    border-color: #3b82f6; /* Tailwind blue-500 */
+  }
+</style>
+</head>
+<body class="bg-gray-100 font-sans antialiased">
+    <div id="root"></div>
+    <script type="module" src="/index.tsx"></script>
+</body>
+</html>
